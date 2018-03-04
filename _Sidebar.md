@@ -7,6 +7,7 @@
 **Content**
 
 * [Game Vision](https://github.com/OrbyteGames/Clementine/wiki/Game-Vision)
+* [Core Gameplay](https://github.com/OrbyteGames/Clementine/wiki/Core-Gameplay)
    * [Menu Flow](https://github.com/OrbyteGames/Clementine/wiki/Menu-flow)
    * [Camera](https://github.com/OrbyteGames/Clementine/wiki/Camera)
    * [Clementine](https://github.com/OrbyteGames/Clementine/wiki/Clementine)
