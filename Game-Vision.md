@@ -1,0 +1,1 @@
+Survival horror, where Limbo meets 3D. The player solves puzzles through an emotional journey in a dangerous dark world between life and death.
