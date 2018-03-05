@@ -1,5 +1,7 @@
 These lights are always On, if FX Sphere Collider overlaps with, the light flickers 1 sec, after that, if still overlapping, flickers very low between 2-5 sec
 
+### Examples:
+
 ![](http://drinkmoringa.biz/wp-content/uploads/0000029-small-vertical-neon-open-sign-550-picture-of-home-design-0.jpeg)
 ![](http://www.biodiversidadvirtual.org/etno/data/media/417/Farolas-colgantes-Parque-Valdebernardo-Madrid-14863.jpg)
 
