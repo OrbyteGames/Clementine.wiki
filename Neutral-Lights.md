@@ -1,1 +1,1 @@
-dawweawe
+This is normal illumination to light the enviroment never affected by anything
