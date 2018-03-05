@@ -6,6 +6,6 @@ sdfdsfsdf
 
 ![](http://www.grabadosuniversal.com/wp-content/uploads/2014/03/LETRERO-ARMADO-EN-ALUMINIO-NATURAL-CEPILLADO-ILIMINADO-CON-LUZ-LED-BLANCO-CALIDO-7.jpg)
 
-![](http://www.creargrafica.com/dt_gallery_category/macro/page/2/)
+![](http://www.creargrafica.com/wp-content/uploads/2016/11/96e1a754-4a9a-47ef-bb97-03b51ba851d0.jpg)
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51JDUMPwhdL.jpg)
