@@ -7,3 +7,4 @@
   * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
   * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
   * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
+  * [Lights On Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-On-Objects)
