@@ -4,5 +4,5 @@
 * [Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat)
 * [Shadow Bugs](https://github.com/OrbyteGames/Clementine/wiki/Shadow-Bugs)
 * [City](https://github.com/OrbyteGames/Clementine/wiki/City)
-* [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
-* [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
+  * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
+  * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
