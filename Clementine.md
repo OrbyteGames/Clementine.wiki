@@ -1,6 +1,6 @@
 
 * [Movement](https://github.com/OrbyteGames/Clementine/wiki/Clementine#movement)
-* Action Button
+* [Action Button](https://github.com/OrbyteGames/Clementine/wiki/Clementine#action-button)
 * Activation Sphere Collider
 * FX Sphere Collider
 * Hit Status
