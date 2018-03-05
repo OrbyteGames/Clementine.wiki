@@ -1,4 +1,6 @@
-When FX Sphere Collider overlaps with, the event objects starts animation, sound and a 2D animation is played over the wall.
+When FX Sphere Collider overlaps with, the event objects starts animation, sound and a 2D animation is played over the wall
+
+### Examples:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cptvdisplay.jpg/1280px-Cptvdisplay.jpg)
 
