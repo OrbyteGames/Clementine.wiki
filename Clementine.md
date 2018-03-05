@@ -29,7 +29,7 @@ Only one button can be pressed in the game. It performs an action depending on w
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
-* **Climb:** The player can climb 1 m heights
+* **Climb:** The player can climb 1 m heights. It must be 1x1 m up for animation 
 
 ![](https://image.ibb.co/nFbKL7/Climbing.jpg)
 
