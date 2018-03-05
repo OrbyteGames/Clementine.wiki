@@ -6,3 +6,4 @@
 * [City](https://github.com/OrbyteGames/Clementine/wiki/City)
   * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
   * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
+  * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
