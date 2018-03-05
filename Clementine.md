@@ -3,7 +3,7 @@
 * [Action Button](https://github.com/OrbyteGames/Clementine/wiki/Clementine#action-button)
 * [Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders)
 * [Hit Status](https://github.com/OrbyteGames/Clementine/wiki/Clementine#hit-status)
-* Light Footprints
+* [Light Footprints](https://github.com/OrbyteGames/Clementine/wiki/Clementine#light-footprints)
 * Halo fragments
 * Death(Only BossFight)
 
