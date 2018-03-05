@@ -1,3 +1,14 @@
+* [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
+* [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
+* [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
+* [Lights On Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-On-Objects)
+* [Lights Off Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-Off-Objects)
+* [Neutral Lights](https://github.com/OrbyteGames/Clementine/wiki/Neutral-Lights)
+
+
+***
+
+
 * Zones
   * Starting Zone
   * Zone 2
