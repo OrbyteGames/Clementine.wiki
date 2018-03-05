@@ -25,7 +25,7 @@
 ### Action Button
 
 Only one button can be pressed in the game. It performs an action depending on where Clementine is located and facing.
-* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions. Clementine's run speed is reduced to 1.5 while pushing (1 during hit status).
+* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions. Clementine's run speed is reduced to 1.5 while pushing (1 during hit status) (Ref:[Resident Evil HD](https://www.youtube.com/watch?v=BUeFdVYZyMc))
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
