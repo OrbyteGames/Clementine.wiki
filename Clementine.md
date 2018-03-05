@@ -29,7 +29,7 @@ Only one button can be pressed in the game. It performs an action depending on w
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
-* **Climb:** The player can climb 1 m heights. It must be 1x1 m up for animation (Ref:[Prince of Persia](https://www.youtube.com/watch?v=UgKP0kYnGmU)) 
+* **Climb:** The player can climb 1 m heights. It must be 1x1 m up for animation (ref:[Prince of Persia](https://www.youtube.com/watch?v=UgKP0kYnGmU)) 
 
 ![](https://image.ibb.co/nFbKL7/Climbing.jpg)
 
@@ -48,7 +48,7 @@ Activation Sphere Collider
 * If reached 3 sec the value (100) remains forever and the puzzle can be solved
 * Also gathers collectable items (coins)
 
-FX Sphere Collider
+FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=Myn_YNHHvaE))
 
 * Any light off overlapped flickers 1 sec. After that, if still overlapping, it turns on
 * Any light on overlapped flickers 1 sec. After that, if still overlapping, it flickers randomly less often (between 2-5 sec)
