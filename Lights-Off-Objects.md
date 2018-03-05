@@ -1,4 +1,6 @@
-sdfdsfsdf
+When FX Sphere Collider overlaps with, the object lights flickers 1 sec, then starts animation and remains on
+
+### Examples:
 
 ![](https://www.lights4fun.co.uk/files/uk/imagelibrary/sections/backgrounds/original/268KGAV3-FairyLightWallParallax.jpg)
 
