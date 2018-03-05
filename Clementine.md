@@ -1,8 +1,7 @@
 
 * [Movement](https://github.com/OrbyteGames/Clementine/wiki/Clementine#movement)
 * [Action Button](https://github.com/OrbyteGames/Clementine/wiki/Clementine#action-button)
-* Activation Sphere Collider
-* FX Sphere Collider
+* [Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders)
 * Hit Status
 * Light Footprints
 * Halo fragments
