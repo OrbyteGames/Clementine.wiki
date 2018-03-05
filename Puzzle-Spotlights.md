@@ -1,4 +1,8 @@
-asdasdsadas
+When Activation Sphere Collider overlaps with, the light value rises from 0 to 100 over 3 seconds (some lightnings appears from Clementine to the object).
+* If not reached 3 seconds the value falls slowly
+* if reached 3 seconds, it remains forever and the puzzle can be solved
+
+### Examples:
 
 ![](https://www.philips.co.in/c-dam/b2c/category-pages/lighting/car-lights/car-lights-dec-2017/halogen.jpg)
 
