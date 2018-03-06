@@ -8,6 +8,7 @@ Spawn:
 * Can spawn from "Holes"
 
 Move:
+* Run speed = 4 (provisional)
 * After spawn, they walk down the walls
 * When in Clementine's floor level they seek her dodging obstacles
 * Can't climb
