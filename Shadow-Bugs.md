@@ -38,4 +38,4 @@ Hole:
 * Spawns a Shadow Bug between 4-8 sec (provisional)
 * Can be destroyed by some kind of light
 
-![](https://image.ibb.co/fRf7Sn/Hole.jpg)
+![](https://image.ibb.co/cahFDS/Hole.jpg)
