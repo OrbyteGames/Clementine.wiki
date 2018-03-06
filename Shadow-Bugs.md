@@ -7,7 +7,7 @@ Shadow Bugs are Insect shadows that attacks Clementine
 ### Spawn:
 * Can spawn from nonewhere with a spider web
 * Can be there before
-* Can spawn from "Holes"
+* Can spawn from [Holes](https://github.com/OrbyteGames/Clementine/wiki/Shadow-Bugs#hole)
 
 ![](https://image.ibb.co/djEy07/spawn.jpg)
 
