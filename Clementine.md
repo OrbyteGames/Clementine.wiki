@@ -5,7 +5,6 @@
 * [Hit Status](https://github.com/OrbyteGames/Clementine/wiki/Clementine#hit-status)
 * [Light Footprints](https://github.com/OrbyteGames/Clementine/wiki/Clementine#light-footprints)
 * Halo fragments
-* Death(Only BossFight)
 
 
 ***
@@ -80,8 +79,6 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ### Halo fragments
 
-***
 
-### Death(Only BossFight)
 
 
