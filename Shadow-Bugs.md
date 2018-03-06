@@ -22,7 +22,7 @@ Move:
 ![](https://image.ibb.co/kcCFDS/movement.jpg)
 
 Attack:
-* When contact Clementine the Bug fades
+* When contact Activation Sphere Collider the Bug jumps to Clementine and fades
 * Clementine gets Hit
 
 ![](https://image.ibb.co/h1o0f7/attack.jpg)
