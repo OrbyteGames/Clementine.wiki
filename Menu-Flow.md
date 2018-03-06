@@ -6,3 +6,13 @@ Main menu Screen
 * Options
 * Quit
 
+Credits
+* Back
+
+Options (provisional)
+* Music volume
+* FX volume
+* Controls
+* Back
+
+
