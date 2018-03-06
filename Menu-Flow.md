@@ -12,7 +12,13 @@ Credits
 Options (provisional)
 * Music volume
 * FX volume
-* Controls
+* Help/Controls
 * Back
+
+In-Game Menu
+* Back to game
+* HelpControls
+* Quit 
+
 
 
