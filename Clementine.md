@@ -62,6 +62,8 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 * Being Hit makes Clementine flickering and reduces her run speed to 2 for 4 sec
 * A second Hit reduces run speed to 1.5 and resets the duration (4 sec)
 * Any more Hit = Second Hit 
+* Falling from high = second hit
+* **While in Hit status Sphere Colliders are disabled**
 
 ![](https://image.ibb.co/ks6QtS/Hit.jpg)
 
