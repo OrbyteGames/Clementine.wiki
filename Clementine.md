@@ -14,8 +14,8 @@
 ### Movement
 
 * Camera relative controls. The current camera's local axis manage Clementine's direction (Ref:[Mario64](https://www.youtube.com/watch?v=qINyrjOrAP4))
-* Run Speed = 3
-* Gravity = 5
+* Run Speed = 3 (provisional)
+* Gravity = 5 (provisional)
 
 ![](https://image.ibb.co/d1UmYS/Capsule.jpg)
 
@@ -41,9 +41,9 @@ Only one button can be pressed in the game. It performs an action depending on w
 
 Activation Sphere Collider
 
-* Triggers Puzzle Spotlights after 3 sec overlapping
-* The light value goes from 0 to 100 over 3 sec
-* If not reached 3 sec it falls slowly to 0
+* Triggers Puzzle Spotlights after 3 sec overlapping (provisional)
+* The light value goes from 0 to 100 over 3 sec (provisional)
+* If not reached 3 sec it falls slowly to 0 (provisional)
 * If reached 3 sec the value (100) remains forever and the puzzle can be solved
 * Also gathers collectable items (coins)
 
@@ -59,10 +59,10 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ### Hit Status
 
-* Being Hit makes Clementine flickering and reduces her run speed to 2 for 4 sec
-* A second Hit reduces run speed to 1.5 and resets the duration (4 sec)
+* Being Hit makes Clementine flickering and reduces her run speed to 2 for 4 sec (provisional)
+* A second Hit reduces run speed to 1.5 and resets the duration (4 sec) (provisional)
 * Any more Hit = Second Hit 
-* Falling from high = second hit
+* Falling from high = Second hit
 * **While in Hit status Sphere Colliders are disabled**
 
 ![](https://image.ibb.co/ks6QtS/Hit.jpg)
