@@ -4,6 +4,7 @@
 * [Lights On Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-On-Objects)
 * [Lights Off Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-Off-Objects)
 * [Neutral Lights](https://github.com/OrbyteGames/Clementine/wiki/Neutral-Lights)
+* [People](https://github.com/OrbyteGames/Clementine/wiki/People)
 
 
 ***
