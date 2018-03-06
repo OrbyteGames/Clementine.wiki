@@ -35,6 +35,7 @@ Die:
 
 Hole:
 * Appears high in walls
+* Throbs like a heart
 * Spawns a Shadow Bug between 4-8 sec (provisional)
 * Can be destroyed by some kind of light
 
