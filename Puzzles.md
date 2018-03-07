@@ -9,7 +9,7 @@
 * The wheel in front of the car is always spinning
 * The cat's tail is trapped in the door
 
-1. The player turn On the Puzzle Spotlight by approaching
+1. The player turns On the Puzzle Spotlight by approaching
 1. The wheel's shadow spins the door's wheel
 1. The cat is free
 1. The door opens
@@ -20,5 +20,14 @@
 ***
 
 ### Puzzle 2: Push the container
+* The container blocks the way
+
+1. The player turns On the Puzzle Spotlight by approaching
+1. The player turns On the toy robot
+1. The toy robot walks ahead
+1. The toy robot's shadow pushes the container
+1. The way is clear
+
+![](https://image.ibb.co/fgnGq7/Puzzle2.jpg)
 
 
