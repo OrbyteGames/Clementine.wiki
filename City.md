@@ -1,5 +1,5 @@
 ### Goals
-* The Hole in the sky
+* [The Hole in the sky](https://github.com/OrbyteGames/Clementine/wiki/The-Hole-in-the-sky)
 * Torches
 * Magic Stairs
 * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
