@@ -35,6 +35,6 @@
 * The cat only jumps up or down **only** from Stop points
 
 ### What if the Clementine gets lost?
-* The Cat respawns in the nearest **passed** Stop point out of sight
+* The Cat respawns in the nearest **passed** Stop point out of Camera (maybe miaows)
 
 
