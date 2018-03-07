@@ -1,6 +1,8 @@
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
 ### Movement
+* His Run speed is higher than Clementine's
+* The cat runs over a rail
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
 * The cat waits till the puzzle is solved to run away again
@@ -29,5 +31,10 @@
 * When the puzzle is solved, the cat runs away again to the next Stop point
 * When all torches are on, the cat stands in a high place near the stairs staring Clementine and proyecting the death's shadow
 
+### What if the cat has to jump?
+* The cat only jumps up or down **only** from Stop points
+
+### What if the Clementine gets lost?
+* The respawn in the nearest **passed** Stop point out of sight
 
 
