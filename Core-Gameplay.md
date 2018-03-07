@@ -1,3 +1,6 @@
+Clementine has to solve 4 puzzles. For each puzzle the cat turns on a spotlight in the center of the map revealing a magic stairs to rise up to the hole in the sky and escape the darkworld. During the journey Clementine will face shadow enemies and some emotional events
+
+
 * [Menu Flow](https://github.com/OrbyteGames/Clementine/wiki/Menu-flow)
 * [Camera](https://github.com/OrbyteGames/Clementine/wiki/Camera)
 * [Clementine](https://github.com/OrbyteGames/Clementine/wiki/Clementine)
