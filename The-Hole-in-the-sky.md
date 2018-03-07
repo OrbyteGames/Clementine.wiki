@@ -7,6 +7,6 @@
 
 ![](https://image.ibb.co/bMNU8S/8589130414160_sky_black_hole_wallpaper_hd.jpg)
 
-![](http://buzzerg.com/wp-content/uploads/8589130414160-sky-black-hole-wallpaper-hd.jpg)
+![](https://pre00.deviantart.net/2d16/th/pre/f/2009/318/0/7/3d_desgin___hole_in_the_sky_by_prohe.jpg)
 
 ![](https://pre00.deviantart.net/2d16/th/pre/f/2009/318/0/7/3d_desgin___hole_in_the_sky_by_prohe.jpg)
