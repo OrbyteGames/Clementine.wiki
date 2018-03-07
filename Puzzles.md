@@ -31,3 +31,8 @@
 ![](https://image.ibb.co/fgnGq7/Puzzle2.jpg)
 
 
+***
+
+### Puzzle 3: Build a bridge
+
+
