@@ -1,3 +1,5 @@
+![](https://image.ibb.co/nafFXn/cat.jpg)
+
 ### Movement
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
