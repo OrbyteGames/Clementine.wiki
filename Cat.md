@@ -13,7 +13,7 @@
 
 ***
 
-### Details
+### How it works?
 
 * First appears trapped, and Clementine frees him (provisional)
 * Runs away from Clementine when she aproaches 
