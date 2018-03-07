@@ -18,3 +18,5 @@ When Activation Sphere Collider overlaps with, the light value rises from 0 to 1
 
 ![](http://www.atlantico.net/media/atlantico/images/2008/07/31/2014021510251932835.jpg)
 
+![](http://urhoy.info/wp-content/uploads/2015/12/unique-outdoor-ground-lights-and-compact-spike-light-rustic-19.jpg)
+
