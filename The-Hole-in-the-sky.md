@@ -9,4 +9,4 @@
 
 ![](https://pre00.deviantart.net/2d16/th/pre/f/2009/318/0/7/3d_desgin___hole_in_the_sky_by_prohe.jpg)
 
-![](https://pre00.deviantart.net/2d16/th/pre/f/2009/318/0/7/3d_desgin___hole_in_the_sky_by_prohe.jpg)
+![](https://synapticism.com/x/taiwan-taipei-daan-hole-in-the-sky-900x900.jpg)
