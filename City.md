@@ -1,3 +1,7 @@
+### Goals
+* The Hole in the sky
+* Torches
+* Magic Stairs
 * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
 * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
 * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
