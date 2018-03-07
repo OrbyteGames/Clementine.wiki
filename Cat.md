@@ -18,13 +18,12 @@
 ![](https://image.ibb.co/ndNR57/path.jpg)
 
 * First appears trapped, and Clementine frees him (provisional)
+
+![](https://preview.ibb.co/hvxtk7/Collider1.jpg)
+
 * Runs away from Clementine when she aproaches 
 
 ![](https://image.ibb.co/hCAkyS/Collider2.jpg)
-
-### Overlaps
-
-![](https://preview.ibb.co/hvxtk7/Collider1.jpg)
 
 * Runs to the next puzzle
 * When reaches a puzzle the cat sits over the [Puzzle Spot Light](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
