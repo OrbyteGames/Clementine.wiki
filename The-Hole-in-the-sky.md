@@ -5,7 +5,7 @@
 ### The Hole in the Sky
 ![](http://icons.wunderground.com/data/wximagenew/y/yardlover/67.jpg)
 
-![](https://i.imgur.com/so08I.jpg)
+![](https://image.ibb.co/bMNU8S/8589130414160_sky_black_hole_wallpaper_hd.jpg)
 
 ![](http://buzzerg.com/wp-content/uploads/8589130414160-sky-black-hole-wallpaper-hd.jpg)
 
