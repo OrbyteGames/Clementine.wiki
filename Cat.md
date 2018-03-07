@@ -16,12 +16,14 @@
 * When all torches are on, the cat stands in a high place near the stairs staring Clementine and proyecting the death's shadow
 
 
+***
+
 ### Movement
-
-
-
-
+* When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
+* The cat moves from Stop point to Stop point until gets a Puzzle point
+* The cat waits till the puzzlke is solved to run away again
 
 ### Scratch
+* When the gets the puzzle point, he scratches
+* After, the cat scratches randomly sometimes (between 10-15 sec provisional)
 
-### Head Aiming
