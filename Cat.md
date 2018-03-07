@@ -3,7 +3,7 @@
 ### Movement
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
-* The cat waits till the puzzlke is solved to run away again
+* The cat waits till the puzzle is solved to run away again
 
 ### Scratch
 * When the gets the puzzle point, he scratches
