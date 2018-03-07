@@ -8,6 +8,7 @@
 ### Scratch
 * When the gets the puzzle point, he scratches
 * After, the cat scratches randomly sometimes (between 10-15 sec provisional)
+* [Video reference](https://www.youtube.com/watch?v=RM7Vu9OkZro)
 
 
 ***
