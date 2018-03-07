@@ -13,3 +13,12 @@
 1. The wheel's shadow spins the door's wheel
 1. The cat is free
 1. The door opens
+
+![](https://image.ibb.co/kELmq7/Puzzle1.jpg)
+
+
+***
+
+### Puzzle 2: Push the container
+
+
