@@ -35,6 +35,6 @@
 * The cat only jumps up or down **only** from Stop points
 
 ### What if the Clementine doesn't follow the Cat?
-* If the distance between Clementine and the Cat is greater than 75m the Cat respawns in the nearest **passed** Stop point out of Camera (maybe meows)
+* If the distance between Clementine and the Cat is greater than 75m (provisional) the Cat respawns in the nearest **passed** Stop point out of Camera (maybe meows)
 
 
