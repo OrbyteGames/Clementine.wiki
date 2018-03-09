@@ -1,11 +1,16 @@
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
-### Movement
+### Fish Bones
+* The cat tries to get some Fish Bones each puzzle (first not)
+
+![](https://image.ibb.co/bwb7Xn/Raspa.jpg)
+
+### How it works?
 * His Run speed is higher than Clementine's
 * The cat runs over a rail
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
-* The cat wants to get the Fish Scrape, but needs Clementine to help him solving the puzzle
+* The cat wants to get the Fish Bones, but needs Clementine to help him solving the puzzle
 * When the puzzle is solved, the Cat gets the Fish Scrape and the Cat thanks Clementine by turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches)
 * The Cat runs to the next Stop point
 
