@@ -6,9 +6,9 @@
 ![](https://image.ibb.co/bwb7Xn/Raspa.jpg)
 
 ### Light charged Cat
-* Once the cat is fed, he gets a light glow
-* The cat puts this light glow in a Torch to turn it on
-* The cat loses the light glow and looks for the next puzzle
+* Once the cat is fed, he gets a white glow
+* The cat puts this white glow in a Torch to turn it on
+* The cat loses the white glow and looks for the next puzzle
 
 ![](https://image.ibb.co/ebc357/Charged_Cat.jpg)
 
