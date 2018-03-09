@@ -5,13 +5,9 @@
 * The cat runs over a rail
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
-* The cat waits till the puzzle is solved to run away again
-
-### Scratch
-* When the gets the puzzle point, he scratches
-* After, the cat scratches randomly sometimes (between 10-15 sec provisional)
-* [Video reference](https://www.youtube.com/watch?v=RM7Vu9OkZro)
-
+* The cat wants to get the Fish Scrape, but needs Clementine to help him solving the puzzle
+* When the puzzle is solved, the Cat gets the Fish Scrape and the Cat thanks Clementine by turning on another Torch
+* The Cat runs to the next Stop point
 
 ***
 
@@ -27,8 +23,10 @@
 
 ![](https://image.ibb.co/hCAkyS/Collider2.jpg)
 
-* When reaches a puzzle the cat sits over the [Puzzle Spot Light](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
-* When the puzzle is solved, the cat runs away again to the next Stop point
+* When reaches a puzzle the cat tries to reach the Fish Scrape but is not possible(https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
+* Clementine solves the puzzle to help the Cat
+* When the puzzle is solved, the cat thanks her turning on another torch
+* The cat runs away again to the next Stop point
 * When all torches are on, the cat stands in a high place near the stairs staring Clementine and proyecting the death's shadow
 
 ### What if the cat has to jump?
