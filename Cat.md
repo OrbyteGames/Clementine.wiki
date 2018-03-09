@@ -18,7 +18,7 @@
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until a Puzzle point
 * In a Puzzle point the cat wants to get the Fish Bones, but needs Clementine to help him solving the puzzle
-* When the puzzle is solved, the Cat gets the Fish Bones and becomes Light Charged
+* When the puzzle is solved, the Cat gets the Fish Bones and becomes [Light Charged](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
 * The Cat thanks Clementine by turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches) dropping the Glow on it
 * The Cat runs to the next Stop point
 
