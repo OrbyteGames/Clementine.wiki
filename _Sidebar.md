@@ -13,7 +13,6 @@
    * [Camera](https://github.com/OrbyteGames/Clementine/wiki/Camera)
    * [Clementine](https://github.com/OrbyteGames/Clementine/wiki/Clementine)
    * [Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat)
-   * [Shadow Bugs](https://github.com/OrbyteGames/Clementine/wiki/Shadow-Bugs)
    * [City](https://github.com/OrbyteGames/Clementine/wiki/City)
       * [The Hole in the sky](https://github.com/OrbyteGames/Clementine/wiki/The-Hole-in-the-sky)
       * [Torches](https://github.com/OrbyteGames/Clementine/wiki/Torches)
