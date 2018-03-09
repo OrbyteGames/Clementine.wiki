@@ -6,7 +6,7 @@
 * When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
 * The cat moves from Stop point to Stop point until gets a Puzzle point
 * The cat wants to get the Fish Scrape, but needs Clementine to help him solving the puzzle
-* When the puzzle is solved, the Cat gets the Fish Scrape and the Cat thanks Clementine by turning on another Torch
+* When the puzzle is solved, the Cat gets the Fish Scrape and the Cat thanks Clementine by turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches)
 * The Cat runs to the next Stop point
 
 ***
@@ -25,7 +25,7 @@
 
 * When reaches a puzzle the cat tries to reach the Fish Scrape but is not possible(https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
 * Clementine solves the puzzle to help the Cat
-* When the puzzle is solved, the cat thanks her turning on another torch
+* When the puzzle is solved, the cat thanks her turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches)
 * The cat runs away again to the next Stop point
 * When all torches are on, the cat stands in a high place near the stairs staring Clementine and proyecting the death's shadow
 
