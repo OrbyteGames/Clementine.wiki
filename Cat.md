@@ -5,6 +5,13 @@
 
 ![](https://image.ibb.co/bwb7Xn/Raspa.jpg)
 
+### Light charged Cat
+* Once the cat is fed, he gets a light glow
+* The cat puts this light glow in a Torch to turn it on
+* The cat loses the light glow and looks for the next puzzle
+
+![](https://image.ibb.co/ebc357/Charged_Cat.jpg)
+
 ### How it works?
 * His Run speed is higher than Clementine's
 * The cat runs over a rail
