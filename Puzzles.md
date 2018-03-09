@@ -26,9 +26,11 @@
 1. The player turns On the toy robot
 1. The toy robot walks ahead
 1. The toy robot's shadow pushes the container
-1. The way is clear
+1. The Fish Bones falls 
+1. The Cat gets the Fish Bones and gets the White Glow
 
-![](https://image.ibb.co/fgnGq7/Puzzle2.jpg)
+
+![](https://image.ibb.co/f80ONn/Puzzle2.jpg)
 
 
 ***
