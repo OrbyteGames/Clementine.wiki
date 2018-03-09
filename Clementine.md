@@ -9,7 +9,7 @@
 
 ### Movement
 
-* Camera relative controls. The current camera's local axis manage Clementine's direction (Ref:[Mario64](https://www.youtube.com/watch?v=qINyrjOrAP4))
+* Camera relative controls. The current camera's local axis manage Clementine's direction (ref:[Mario64](https://www.youtube.com/watch?v=qINyrjOrAP4))
 * Run Speed = 3 (provisional)
 * Gravity = 5 (provisional)
 
