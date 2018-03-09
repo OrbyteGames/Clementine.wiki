@@ -51,7 +51,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 * Clementine leaves light footprints behind her. Remains 3 sec each
 * While in Hit Status leaves irregular white spots
 
-![](https://image.ibb.co/mnf1YS/Footprints.jpg)
+![](https://image.ibb.co/hd4shn/Footprints_B.jpg)
 
 ***
 
