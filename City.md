@@ -16,4 +16,4 @@
 
 
 ### Visual References
-* [Stranger Things (particles)](https://www.youtube.com/watch?v=7ChmSOAGsqU)
+* [Stranger Things (particles min 1:24)](https://www.youtube.com/watch?v=7ChmSOAGsqU)
