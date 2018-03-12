@@ -11,3 +11,9 @@
 * [People](https://github.com/OrbyteGames/Clementine/wiki/People)
 
 
+***
+
+
+
+### Visual References
+* [Stranger Things (particles)](https://www.youtube.com/watch?v=7ChmSOAGsqU)
