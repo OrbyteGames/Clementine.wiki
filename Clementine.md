@@ -29,17 +29,14 @@ The player can climb 1 m heights. It must be 1x1 m up for animation (ref:[Prince
 
 Activation Sphere Collider
 
-* Triggers Puzzle Spotlights after 3 sec overlapping (provisional)
+* Triggers Puzzle Spotlights when contact
 * The light value goes from 0 to 100 over 3 sec (provisional)
-* If not reached 3 sec it falls slowly to 0 (provisional)
-* If reached 3 sec the value (100) remains forever and the puzzle can be solved
-* Also gathers collectable items (coins)
 
 FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=Myn_YNHHvaE))
 
-* Any light off overlapped flickers 1 sec. After that, if still overlapping, it turns on
-* Any light on overlapped flickers 1 sec. After that, if still overlapping, it flickers randomly less often (between 2-5 sec)
-* Any electronic gadget overlapped flickers 1 sec. After that, if still overlapping, begins animation and sound 
+* Any light off contact makes the light flickers 1 sec. After that, it remains on while within the range. when out of range it turns off
+* Any light on contact makes the light flickers 1 sec. After that, it remains flickering randomly while within the range less often (between 2-5 sec). It stops flickering when out of range
+* Any electric gadget within range turns on light and begins animation and sound. If out of range the process is interrupted 
 
 ![](https://image.ibb.co/jzCqtS/Sphere_Colliders.jpg)
 
@@ -47,7 +44,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ### Light Footprints
 
-* Clementine leaves light footprints behind her. Remains 3 sec each
+* Clementine leaves light footprints behind her. Remains 3 sec each (provisional)
 
 ![](https://image.ibb.co/hd4shn/Footprints_B.jpg)
 
