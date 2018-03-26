@@ -1,4 +1,7 @@
 * People are subtle shapes walking by the city
+* Their opacity falls to 0 or rise to 50, making them disappear or appear randomly (between 3 to 6 seconds each state (provisional))
+* Have to possible states: Standing or Walking
+* While Standing they have certain posses (like sitting, looking a shop...)
 * They walk over a circuit previously designed
 * They walk on buckle
 * Player cannot interact with
