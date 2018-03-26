@@ -1,4 +1,4 @@
-When FX Sphere Collider overlaps with, the object lights flickers 1 sec, then starts animation and remains on
+When FX Sphere Collider contacts with, the object turns on, then starts animation and sound while within range
 
 ### Examples:
 
