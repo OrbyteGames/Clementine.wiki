@@ -12,8 +12,6 @@ When FX Sphere Collider contacts with, the object turns on, then starts animatio
 
 ![](https://media.istockphoto.com/photos/retro-tin-robot-toy-picture-id183421504?s=170667a)
 
-https://img.tomtop.com/product/xy/500/500/p/gu1/R/L/RM9127BL/RM9127BL-1-a715-4QBX.jpg
-
 ![](https://audiogold.co.uk/app/uploads/2017/04/BIG_wriggling-coca-cola-can.jpg)
 
 ![](http://leversetdujour.info/attachment/full/toy-cars-for-kids/kids-electric-car-toys--hobbies-ebay.jpg)
