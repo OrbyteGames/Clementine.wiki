@@ -1,4 +1,4 @@
-* The Torches make appears the Magic Stairs progressively
+* The Torches make appears the Magic Stairs gradually
 * There are 4 Torches (and 4 appearance states)
 * When a Puzzle is solved the linked Torch turns on
 
