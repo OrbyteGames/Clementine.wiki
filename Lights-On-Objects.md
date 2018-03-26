@@ -1,4 +1,4 @@
-These lights are always On, if FX Sphere Collider overlaps with, the light flickers 1 sec, after that, if still overlapping, flickers very low between 2-5 sec
+These lights are always On, if FX Sphere Collider contacts with, the light flickers 1 sec, after that, if still within range, flickers very low between 2-5 sec
 
 ### Examples:
 
