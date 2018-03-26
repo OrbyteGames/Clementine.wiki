@@ -8,9 +8,9 @@ Survival horror, where Limbo meets 3D. The player solves puzzles through an emot
 ***
 
 
-### Limbo ([wiki](https://en.wikipedia.org/wiki/Limbo_(video_game)))
+### Limbo, Playdead 2010 ([wiki](https://en.wikipedia.org/wiki/Limbo_(video_game)))
 
-Limbo is a puzzle-platform video game developed by independent studio Playdead. The game was released in July 2010 on Xbox Live Arcade, and has since been ported to several other systems, including the PlayStation 3 and Microsoft Windows. Limbo is a 2D side-scroller, incorporating a physics system that governs environmental objects and the player character. 
+Limbo is a puzzle-platform video game 2D side-scroller, incorporating a physics system that governs environmental objects and the player character. 
 
 The player guides an unnamed boy through dangerous environments and traps as he searches for his sister.
 
@@ -22,11 +22,11 @@ The player guides an unnamed boy through dangerous environments and traps as he 
 ***
 
 
-### Inside ([wiki](https://en.wikipedia.org/wiki/Inside_(video_game))) 
+### Inside, Playdead 2016 ([wiki](https://en.wikipedia.org/wiki/Inside_(video_game))) 
 
-Inside is a puzzle-platformer adventure game developed and published by Playdead in 2016 for PlayStation 4, Xbox One and Microsoft Windows. The game was released for iOS in December 2017. The player controls a boy in a dystopic world, solving environmental puzzles and avoiding death. It is the spiritual successor to Limbo
+Inside is a puzzle-platformer adventure game where the player controls a boy in a dystopic world, solving environmental puzzles and avoiding death. It is the spiritual successor to Limbo
 
-Playdead began work on Inside shortly after the release of Limbo, using Limbo's custom game engine. The team switched to **Unity** to simplify development, adding their own rendering routines, **later released as open source**, to create a signature look.
+Playdead began work on Inside shortly after the release of Limbo, using Limbo's custom game engine. The team switched to **Unity** to simplify development, adding their own rendering routines, **later released as open source**, to create a signature look
 
 ![](https://steampay.com/product/inside.jpg)
 
@@ -36,10 +36,10 @@ Playdead began work on Inside shortly after the release of Limbo, using Limbo's 
 ***
 
 
-### Rain ([wiki](https://en.wikipedia.org/wiki/Rain_(video_game)))
-Rain, known in Asia as Lost in the Rain, is an adventure video game developed by SCE Japan Studio published by Sony Computer Entertainment for the PlayStation 3 video game console. The game was revealed at Gamescom and was released as a digital download on the PlayStation Network in 2013.
+### Rain, SCE Japan Studio 2013 ([wiki](https://en.wikipedia.org/wiki/Rain_(video_game)))
+Rain, known in Asia as Lost in the Rain, is an adventure video game that takes place in a town loosely inspired by mid-twentieth century Paris, and follows a young boy. 
 
-Rain takes place in a town loosely inspired by mid-twentieth century Paris, and follows a young boy. In the opening of the game, he is stuck in bed at home with a fever. During the day he stares out of his window and sees an invisible girl in the rain who is given form by the rain casting a silhouette around her. She stares at him for a brief second before being chased away by something huge and menacing that is also invisible unless the rain gives it a form.
+In the opening of the game, he is stuck in bed at home with a fever. During the day he stares out of his window and sees an invisible girl in the rain who is given form by the rain casting a silhouette around her. She stares at him for a brief second before being chased away by something huge and menacing that is also invisible unless the rain gives it a form.
 
 ![](http://static.tvtropes.org/pmwiki/pub/images/rain_game_duo.jpg)
 
