@@ -27,3 +27,14 @@ The player guides an unnamed boy through dangerous environments and traps as he 
 Inside is a puzzle-platformer adventure game developed and published by Playdead in 2016 for PlayStation 4, Xbox One and Microsoft Windows. The game was released for iOS in December 2017. The player controls a boy in a dystopic world, solving environmental puzzles and avoiding death. It is the spiritual successor to Limbo
 
 Playdead began work on Inside shortly after the release of Limbo, using Limbo's custom game engine. The team switched to **Unity** to simplify development, adding their own rendering routines, **later released as open source**, to create a signature look.
+
+![](https://steampay.com/product/inside.jpg)
+
+* [Gameplay video](https://www.youtube.com/watch?v=vPcolQbesz4)
+
+
+***
+
+
+### Rain
+
