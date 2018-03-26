@@ -1,5 +1,5 @@
-* The Torches make appears the Magic Stairs
-* There are 4 Torches
+* The Torches make appears the Magic Stairs progressively
+* There are 4 Torches (and 4 appearance states)
 * When a Puzzle is solved the linked Torch turns on
 
 ![](https://image.architonic.com/img_pfm2-4/200/6655/Bodeneinbau_01_b.jpg)
