@@ -24,10 +24,8 @@ When activated the Clementine's shadow appears riding in the wall and his parent
 ***
 
 
-### Examples:
+### Provisional:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cptvdisplay.jpg/1280px-Cptvdisplay.jpg)
 
 
-
-![](http://fotos.diariovasco.com/201012/p1010985.jpg)
