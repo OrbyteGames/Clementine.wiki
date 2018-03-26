@@ -36,5 +36,11 @@ Playdead began work on Inside shortly after the release of Limbo, using Limbo's 
 ***
 
 
-### Rain
+### Rain ([wiki](https://en.wikipedia.org/wiki/Rain_(video_game)))
+Rain, known in Asia as Lost in the Rain, is an adventure video game developed by SCE Japan Studio published by Sony Computer Entertainment for the PlayStation 3 video game console. The game was revealed at Gamescom and was released as a digital download on the PlayStation Network in 2013.
 
+Rain takes place in a town loosely inspired by mid-twentieth century Paris, and follows a young boy. In the opening of the game, he is stuck in bed at home with a fever. During the day he stares out of his window and sees an invisible girl in the rain who is given form by the rain casting a silhouette around her. She stares at him for a brief second before being chased away by something huge and menacing that is also invisible unless the rain gives it a form.
+
+![](http://static.tvtropes.org/pmwiki/pub/images/rain_game_duo.jpg)
+
+* [Gameplay Video](https://www.youtube.com/watch?v=obat4y__w8A&t=534s)
