@@ -1,6 +1,6 @@
 * Is the goal of the game
 * Can be reached by making appears the Magic Stairs
-* The Magic Stairs appears by turning on all the Torches
+* The Magic Stairs can be walked by turning on all the Torches
 
 ### The Hole in the Sky
 ![](http://icons.wunderground.com/data/wximagenew/y/yardlover/67.jpg)
