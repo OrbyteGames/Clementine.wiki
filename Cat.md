@@ -14,12 +14,11 @@
 
 ### How it works?
 * His Run speed is higher than Clementine's
-* The cat runs over a rail
-* When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) overlaps the cat, he runs away
+* When [FX Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders) contacts the cat, he runs away
 * The cat moves from Stop point to Stop point until a Puzzle point
 * In a Puzzle point the cat wants to get the Fish Bones, but needs Clementine to help him solving the puzzle
 * When the puzzle is solved, the Cat gets the Fish Bones and becomes [Light Charged](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
-* The Cat thanks Clementine by turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches) dropping the Glow on it
+* The Cat thanks Clementine by turning on another [Torch](https://github.com/OrbyteGames/Clementine/wiki/Torches) with a magic howling
 * The Cat runs to the next Stop point
 
 ***
@@ -37,9 +36,6 @@
 ![](https://image.ibb.co/hCAkyS/Collider2.jpg)
 
 
-
-### What if the cat has to jump?
-* The cat only jumps up or down **only** from Stop points
 
 ### What if the Clementine doesn't follow the Cat?
 * If the distance between Clementine and the Cat is greater than 75m (provisional) the Cat respawns in the nearest **passed** Stop point out of Camera (maybe meows)
