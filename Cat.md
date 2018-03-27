@@ -1,6 +1,6 @@
 * [Fish Bones](https://github.com/OrbyteGames/Clementine/wiki/Cat#fish-bones)
 * [Light charged Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
-* How it works?
+* [How it works?](https://github.com/OrbyteGames/Clementine/wiki/Cat#how-it-works)
 * States Machine
 
 ![](https://image.ibb.co/nafFXn/cat.jpg)
