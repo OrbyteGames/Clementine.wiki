@@ -35,6 +35,10 @@
 
 ![](https://image.ibb.co/hCAkyS/Collider2.jpg)
 
+### Cat States Machine
+
+![](https://image.ibb.co/nAQ5x7/Cat_States_Machine.jpg)
+
 
 
 ### What if the Clementine doesn't follow the Cat?
