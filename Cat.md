@@ -1,4 +1,4 @@
-* Fish Bones
+* [Fish Bones](https://github.com/OrbyteGames/Clementine/wiki/Cat#fish-bones)
 * Light charged Cat
 * How it works?
 * States Machine
