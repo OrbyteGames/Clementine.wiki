@@ -1,5 +1,13 @@
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
+* Fish Bones
+* Light charged Cat
+* How it works?
+* States Machine
+
+***
+
+
 ### Fish Bones
 * The cat tries to get some Fish Bones each puzzle (first not)
 
@@ -35,10 +43,16 @@
 
 ![](https://image.ibb.co/hCAkyS/Collider2.jpg)
 
+
+***
+
+
 ### Cat States Machine
 
 ![](https://image.ibb.co/nAQ5x7/Cat_States_Machine.jpg)
 
+
+***
 
 
 ### What if the Clementine doesn't follow the Cat?
