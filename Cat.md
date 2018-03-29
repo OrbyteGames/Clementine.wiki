@@ -2,7 +2,7 @@
 * [Light charged Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
 * [How it works?](https://github.com/OrbyteGames/Clementine/wiki/Cat#how-it-works)
 * [States Machine](https://github.com/OrbyteGames/Clementine/wiki/Cat#cat-states-machine)
-* Animations List
+* [Animations List](https://github.com/OrbyteGames/Clementine/wiki/Cat#animations-list)
 
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
