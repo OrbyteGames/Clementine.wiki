@@ -50,7 +50,7 @@
 
 ### Cat States Machine
 
-![](https://image.ibb.co/fhAuun/Cat_States_Machine.jpg)
+![](https://ibb.co/hLRCfS)
 
 
 ***
