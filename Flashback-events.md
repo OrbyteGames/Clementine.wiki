@@ -23,6 +23,14 @@ When activated the Clementine's shadow appears riding in the wall and his parent
 
 ***
 
+### The car accident
+
+![](http://cdn2.autoexpress.co.uk/sites/autoexpressuk/files/styles/3x2_960/public/2018/02/abandoned-car.jpg?itok=q7zOa_GE)
+
+When activated the shadow of the car projects Clementine and her parents inside, then an accident sounds and their shadows fades but the car's one remains
+
+***
+
 
 ### Provisional:
 
