@@ -2,6 +2,7 @@
 * [Light charged Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
 * [How it works?](https://github.com/OrbyteGames/Clementine/wiki/Cat#how-it-works)
 * [States Machine](https://github.com/OrbyteGames/Clementine/wiki/Cat#cat-states-machine)
+* Animations List
 
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
@@ -52,6 +53,22 @@
 
 ![](https://image.ibb.co/iESw77/Cat_States_Machine.jpg)
 
+
+***
+
+### Animations List
+
+* Trapped
+* Run
+* Idle
+* Jump
+* Hunger
+* Magic (Turn On Torch)
+* Smelling
+
+## References
+
+![](https://image.ibb.co/dt2uvS/cat_Samples.jpg)
 
 ***
 
