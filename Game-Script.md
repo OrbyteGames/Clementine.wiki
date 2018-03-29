@@ -1,1 +1,1 @@
-![](https://image.ibb.co/iz5q2n/Game_Script.jpg)
+![](https://image.ibb.co/b9vEUn/Game_Script.jpg)
