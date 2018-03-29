@@ -64,8 +64,6 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ## References
 
-![Crouch](https://art.ngfiles.com/images/24000/24564_bloominglove_the-girl-and-the-cat.png?f1247540563)
-
 ![Crouch](https://images.fineartamerica.com/images-medium-large-5/girl-and-a-cat-anastasiya-malakhova.jpg)
 
 
