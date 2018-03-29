@@ -73,9 +73,3 @@
 ***
 
 
-### What if the Clementine doesn't follow the Cat?
-* If the distance between Clementine and the Cat is greater than 75m (provisional) the Cat respawns in the nearest **passed** Stop point out of Camera (maybe meows)
-
-### What if all Torches are on?
-* When all torches are on, the cat stands in a high place near the stairs staring Clementine and proyecting the death's shadow
-
