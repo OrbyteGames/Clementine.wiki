@@ -3,7 +3,7 @@
 * [Climb](https://github.com/OrbyteGames/Clementine/wiki/Clementine#climb)
 * [Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders)
 * [Light Footprints](https://github.com/OrbyteGames/Clementine/wiki/Clementine#light-footprints)
-* Animations List
+* [Animations List](https://github.com/OrbyteGames/Clementine/wiki/Clementine#animations-list)
 
 ***
 
