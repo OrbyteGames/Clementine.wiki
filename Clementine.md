@@ -3,6 +3,7 @@
 * [Climb](https://github.com/OrbyteGames/Clementine/wiki/Clementine#climb)
 * [Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders)
 * [Light Footprints](https://github.com/OrbyteGames/Clementine/wiki/Clementine#light-footprints)
+* Animations List
 
 ***
 
@@ -49,7 +50,21 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 ![](https://image.ibb.co/hd4shn/Footprints_B.jpg)
 
 ***
+### Animations List
 
+* Wake (intro)
+* Idle
+* Walk
+* Run
+* To Stop
+* Climb
+* Crouch (to cat)
+* Happy (puzzle solved)
+* Fall 
+
+## References
+
+![Crouch](https://images.fineartamerica.com/images-medium-large-5/girl-and-a-cat-anastasiya-malakhova.jpg)
 
 
 
