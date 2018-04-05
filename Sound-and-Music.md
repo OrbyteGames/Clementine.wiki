@@ -32,7 +32,25 @@ Used when:
 
 * Ambient + Noise (sample: [INSIDE - Albinos](https://www.youtube.com/watch?v=U9BR-84aorc))
    * Played in darken streets
-* Howling wind ([sample](https://www.youtube.com/watch?v=RBUtBrk7yzo))
+   * Lasts for 30 sec
+   * Can buckle
+
+* Wind ([Underground Wind Sound](https://www.youtube.com/watch?v=ezgNokA8Qws))
+   * Played in Open places and rooftops
+   * Lasts for 30 sec
+   * Can buckle
+
+* Free Sample: [Death is All - Eight Hours of Dark Ambient](https://www.youtube.com/watch?v=dpWljNHGXwo)
+
+
+***
+
+
+### FX
+
+List underwork
+
+
 
 
 
