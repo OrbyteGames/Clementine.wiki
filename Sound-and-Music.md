@@ -1,9 +1,3 @@
-* Music
-* Atmospherics
-* Fx
-
-***
-
 
 ### Music Proposal
 
