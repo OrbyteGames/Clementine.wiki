@@ -5,9 +5,9 @@
 
 ### Leitmotiv Objetives:
 * Keywords: desolation, loneliness, unknown (other keywords: family, death)
- * Sample1: [Project Zomboid Original Soundtrack - "What we lost"](https://www.youtube.com/watch?v=OBQxHl_Eoag)
- * 
- * 
+   * Sample1: [Project Zomboid Original Soundtrack - "What we lost"](https://www.youtube.com/watch?v=OBQxHl_Eoag)
+   * 
+   * 
 * Played with a music box ([sample](https://www.youtube.com/watch?v=CFZ9g9vEdbE))
 * Has 2 forms: major(hope) and minor(hope lost)
 * Lasts for 10-15 sec
