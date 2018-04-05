@@ -26,6 +26,15 @@ Used when:
 * End game
 
 
+***
+
+### Atmospherics
+
+* Ambient + Noise (sample: [INSIDE - Albinos](https://www.youtube.com/watch?v=U9BR-84aorc))
+   * Played in darken streets
+* Howling wind ([sample](https://www.youtube.com/watch?v=RBUtBrk7yzo))
+
+
 
 
 
