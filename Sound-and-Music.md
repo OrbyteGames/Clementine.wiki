@@ -32,6 +32,7 @@ Used when:
    * Can buckle
 
 * Wind ([Underground Wind Sound](https://www.youtube.com/watch?v=ezgNokA8Qws))
+   * Twists player's mind with underground wind in open places
    * Played in Open places and rooftops
    * Lasts for 30 sec
    * Can buckle
