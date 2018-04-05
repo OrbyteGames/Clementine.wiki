@@ -10,6 +10,12 @@
 * Lasts for 10-15 sec
 * Can buckle
 
+Used when:
+* Title Screen
+* Flashback events
+* End game
+
+
 
 
 
