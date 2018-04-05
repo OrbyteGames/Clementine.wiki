@@ -28,17 +28,20 @@ Used when:
 * Ambient + Noise (sample: [INSIDE - Albinos](https://www.youtube.com/watch?v=U9BR-84aorc)) 
    * Noises make player thinks there's something hidding
    * Played in darken streets
-   * Lasts for 30 sec
+   * Lasts for 5-10 sec
    * Can buckle
 
 * Wind ([Underground Wind Sound](https://www.youtube.com/watch?v=ezgNokA8Qws))
    * Twists player's mind with underground wind in open places
    * Played in Open places and rooftops
-   * Lasts for 30 sec
+   * Lasts for 15-20 sec
    * Can buckle
 
-* Free Sample: [Death is All - Eight Hours of Dark Ambient](https://www.youtube.com/watch?v=dpWljNHGXwo)
-
+* Ambience Music: [Death is All - Eight Hours of Dark Ambient](https://www.youtube.com/watch?v=dpWljNHGXwo)
+   * Very subtle
+   * Played along the game
+   * Lasts for 20-30 sec
+   * Can buckle
 
 ***
 
