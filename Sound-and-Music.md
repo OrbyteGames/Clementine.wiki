@@ -25,7 +25,8 @@ Used when:
 
 ### Atmospherics
 
-* Ambient + Noise (sample: [INSIDE - Albinos](https://www.youtube.com/watch?v=U9BR-84aorc))
+* Ambient + Noise (sample: [INSIDE - Albinos](https://www.youtube.com/watch?v=U9BR-84aorc)) 
+   * Noises make player thinks there's something hidding
    * Played in darken streets
    * Lasts for 30 sec
    * Can buckle
