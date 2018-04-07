@@ -1,4 +1,4 @@
-Puzzle-Adventure game, where Limbo meets 3D. The player solves puzzles through an emotional journey in a dark world between life and death.
+Puzzle-Adventure game, where Limbo meets 3D. The player solves puzzles through an emotional journey in a mysterious world between life and death.
 
 **Main Influences:**
 * Limbo
