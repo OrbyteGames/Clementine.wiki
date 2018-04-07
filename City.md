@@ -1,7 +1,4 @@
 
-* [The Hole in the sky](https://github.com/OrbyteGames/Clementine/wiki/The-Hole-in-the-sky)
-* [Torches](https://github.com/OrbyteGames/Clementine/wiki/Torches)
-* [Magic Stairs](https://github.com/OrbyteGames/Clementine/wiki/Magic-Stairs)
 * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
 * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
 * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
