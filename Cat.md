@@ -1,5 +1,4 @@
-* [Fish Bones](https://github.com/OrbyteGames/Clementine/wiki/Cat#fish-bones)
-* [Light charged Cat](https://github.com/OrbyteGames/Clementine/wiki/Cat#light-charged-cat)
+
 * [How it works?](https://github.com/OrbyteGames/Clementine/wiki/Cat#how-it-works)
 * [States Machine](https://github.com/OrbyteGames/Clementine/wiki/Cat#cat-states-machine)
 * [Animations List](https://github.com/OrbyteGames/Clementine/wiki/Cat#animations-list)
@@ -8,19 +7,6 @@
 
 
 ***
-
-
-### Fish Bones
-* The cat tries to get some Fish Bones each puzzle (first not)
-
-![](https://image.ibb.co/bwb7Xn/Raspa.jpg)
-
-### Light charged Cat
-* Once the cat is fed, he gets a white glow
-* The cat puts this white glow in a Torch to turn it on
-* The cat loses the white glow and looks for the next puzzle
-
-![](https://image.ibb.co/ebc357/Charged_Cat.jpg)
 
 ### How it works?
 * His Run speed is higher than Clementine's
