@@ -44,13 +44,13 @@
 
 ### Animations List
 
-* Trapped
+* Idle1 (sitting)
+* Idle2 (standing up)
 * Run
-* Idle
-* Jump
-* Hunger
-* Magic (Turn On Torch)
-* Smelling
+* Jump1 (1m)
+* Jump2 (2m)
+* Meows (while Idle1)
+* Smelling (Clementine's hand)
 
 ## References
 
