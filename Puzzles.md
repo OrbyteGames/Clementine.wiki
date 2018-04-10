@@ -1,6 +1,6 @@
 * Puzzle 1: Free the Cat
 * Puzzle 2: Push the container
-* Puzzle 3: Build a bridge (under work)
+* Puzzle 3: Water tank
 * Puzzle 4: Move a train (under work)
 
 
@@ -36,8 +36,7 @@
 
 ***
 
-### Puzzle 3: Build a bridge (under work)
-
+### Puzzle 3: Water tank
 ### Puzzle 4: Move a train (under work)
 
 
