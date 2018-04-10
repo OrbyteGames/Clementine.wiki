@@ -45,7 +45,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ### Light Footprints
 
-* Clementine leaves light footprints behind her. Remains 3 sec each (provisional)
+* Clementine leaves light footprints behind her. Remains 1 sec each (provisional)
 
 ![](https://image.ibb.co/hd4shn/Footprints_B.jpg)
 
@@ -54,13 +54,15 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 * Wake (intro)
 * Idle
+* ToWalk (between Idle and Walk)
 * Walk
 * Run
-* To Stop
-* Climb
+* To Stop (betwwen Run and Idle)
+* Climb 
 * Crouch (to cat)
 * Happy (puzzle solved)
 * Fall 
+* Sad/Scare/Surprise (End Game(finds her body))
 
 ## References
 
