@@ -5,7 +5,7 @@ People are subtle shapes walking by the city
 * They walk over a circuit previously designed
 * They walk on buckle
 * Player cannot interact with
-* Have no collisions
+* If the player overlaps with, it fades (Their opacity falls to 0) respawns again 3 seconds after not being overlapped 
 * Emit whispers listened only up close
 * Have random run speeds between 1-2 (provisional)
 
