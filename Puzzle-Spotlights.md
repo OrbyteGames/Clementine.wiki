@@ -1,5 +1,14 @@
 When Activation Sphere Collider contacts with, the light value rises from 0 to 100 over 3 seconds (some lightnings appears from Clementine to the object). After that the puzzle can be solved
 
+Includes:
+* Mesh
+* Materials
+* Animation (if required)
+* Particle System
+* Power Arise Sound
+* Electricity Sound
+* Puzzle Starts Sound
+
 
 ### Examples:
 
