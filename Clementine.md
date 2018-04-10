@@ -57,7 +57,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 * ToWalk (between Idle and Walk)
 * Walk
 * Run
-* To Stop (betwwen Run and Idle)
+* To Stop (between Run and Idle)
 * Climb 
 * Crouch (to cat)
 * Happy (puzzle solved)
