@@ -1,5 +1,12 @@
 These lights are always On, if FX Sphere Collider contacts with, the light flickers 1 sec, after that, if still within range, flickers very low between 2-5 sec
 
+Includes:
+* Script
+* SpotLight
+* Mesh
+* Materials
+* Flickering Sound
+
 ### Examples:
 
 ![](http://drinkmoringa.biz/wp-content/uploads/0000029-small-vertical-neon-open-sign-550-picture-of-home-design-0.jpeg)
