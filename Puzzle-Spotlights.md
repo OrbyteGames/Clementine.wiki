@@ -2,6 +2,7 @@ When Activation Sphere Collider contacts with, the light value rises from 0 to 1
 
 Includes:
 * Script
+* SpotLight
 * Mesh
 * Materials
 * Animation (if required)
