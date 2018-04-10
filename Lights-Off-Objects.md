@@ -1,7 +1,17 @@
 When FX Sphere Collider (NEVER USE COLLIDERS, INSTEAD CALCULATE DISTANCE BY SCRIPT) contacts with, the object turns on, then starts animation and sound while within range
 
-* Is the object is a light the range is 4m
-* Is the object belongs to a puzzle the range is 2m
+* If the object is a light the range is 4m
+* If the object belongs to a puzzle the range is 2m
+
+Includes:
+* Script
+* Light (or lights) 
+* Mesh
+* Animation
+* Materials
+* Animation Sound (if required)
+
+
 
 ### Examples:
 
