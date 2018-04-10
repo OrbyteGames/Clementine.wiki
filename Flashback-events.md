@@ -23,6 +23,14 @@ When activated the Clementine's shadow appears riding in the wall and his parent
 
 ***
 
+### The window
+
+![](http://www.annietaophotography.com/wp-content/uploads/2013/01/San-Francisco-lifestyle-family-photography-family-playing-on-the-couch-by-the-window-BxW.jpg)
+When Clementine passes by the light turns on, and family's shadows is projected over the glass
+
+***
+
+
 ### The car accident
 
 ![](http://cdn2.autoexpress.co.uk/sites/autoexpressuk/files/styles/3x2_960/public/2018/02/abandoned-car.jpg?itok=q7zOa_GE)
