@@ -1,6 +1,7 @@
 When Activation Sphere Collider contacts with, the light value rises from 0 to 100 over 3 seconds (some lightnings appears from Clementine to the object). After that the puzzle can be solved
 
 Includes:
+* Script
 * Mesh
 * Materials
 * Animation (if required)
