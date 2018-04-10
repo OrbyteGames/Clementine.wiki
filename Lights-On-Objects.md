@@ -2,7 +2,7 @@ These lights are always On, if FX Sphere Collider contacts with, the light flick
 
 Includes:
 * Script
-* SpotLight
+* Point Light
 * Mesh
 * Materials
 * Flickering Sound
