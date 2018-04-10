@@ -1,5 +1,6 @@
 * When FX Sphere Collider contacts with, the event objects starts animation, sound and a 2D animation is played over the wall
 * The event lasts all its duration once started
+* The leitmotiv is played
 
 
 ***
