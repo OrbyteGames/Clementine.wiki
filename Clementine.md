@@ -62,6 +62,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 * Crouch (to cat)
 * Happy (puzzle solved)
 * Fall 
+* Landing
 * Sad/Scare/Surprise (End Game(finds her body))
 
 ## References
