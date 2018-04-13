@@ -16,7 +16,15 @@
 ***
 
 ### The mechanic horse
+Includes:
+* Mesh
+* Animation
+* Lights
+* Horsy music
+* Leitmotiv,
+* Family laughs sound
 
+Execution:
 1. (0s 4m range) Lights flickers/ riding animation starts / Horsy music starts
 1. (0.5s) Lights ON (no flickering)
 1. (2s) Leitmotiv starts / Familiy's shadow over the walls fades in 
