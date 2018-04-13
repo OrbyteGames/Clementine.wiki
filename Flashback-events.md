@@ -17,6 +17,12 @@
 
 ### The mechanic horse
 
+1. (0s 4m range) Lights flickers/ riding animation starts / Horsy music starts
+1. (0.5s) Lights ON (no flickering)
+1. (2s) Leitmotiv starts / Familiy's shadow over the walls fades in 
+1. (4s) Happy family laughs sound starts / Horsy music fades slowly(2s) / Animation stops slowly(2s) / Lights turns off2 slowly(s)
+1. (6s) Family laughs and Letimotiv fades out (2s)
+
 ![](http://2.bp.blogspot.com/-R97iGWAwgWA/Ty6r_0SKmnI/AAAAAAAAAaw/_RYIotmr0Yg/s1600/017-1.JPG)
 
 When activated the Clementine's shadow appears riding in the wall and his parents looking at her in a very happy context
