@@ -5,6 +5,8 @@
 
 ![](https://image.ibb.co/nafFXn/cat.jpg)
 
+### Event 1 (First Encounter)
+![](https://image.ibb.co/mTYRxS/Cat_First_Encounter.jpg)
 
 ***
 
