@@ -18,7 +18,7 @@
       * [Map](https://github.com/OrbyteGames/Clementine/wiki/Map)
       * [Puzzle Spotlights](https://github.com/OrbyteGames/Clementine/wiki/Puzzle-Spotlights)
       * [Puzzles](https://github.com/OrbyteGames/Clementine/wiki/Puzzles)
-      * [Flashback Events](https://github.com/OrbyteGames/Clementine/wiki/Flashback-Events)
+      * [Cinematic Events](https://github.com/OrbyteGames/Clementine/wiki/Cinematic-events)
       * [Lights On Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-On-Objects)
       * [Lights Off Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-Off-Objects)
       * [Neutral Lights](https://github.com/OrbyteGames/Clementine/wiki/Neutral-Lights)
