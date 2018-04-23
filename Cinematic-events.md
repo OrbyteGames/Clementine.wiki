@@ -1,3 +1,5 @@
+Used to tell parts of the narrative or focus puzzle events
+
 * Special Camera triggers
 * Player loses control meanwhile
 * Two black bars appears during events and fades out once in the game camera
