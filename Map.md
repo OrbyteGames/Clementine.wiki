@@ -4,7 +4,7 @@
 
 * [Map Info](https://github.com/OrbyteGames/Clementine/wiki/Map#map-info)
 * [Zone 1](https://github.com/OrbyteGames/Clementine/wiki/Map#zone-1)
-* Zone 2
+* [Zone 2](https://github.com/OrbyteGames/Clementine/wiki/Map#zone-1)
 * Zone 3
 * Zone 4
 
