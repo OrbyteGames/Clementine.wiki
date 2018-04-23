@@ -1,6 +1,8 @@
-* When FX Sphere Collider contacts with, the event objects starts animation, sound and a 2D animation is played over the wall
-* The event lasts all its duration once started
-* The leitmotiv is played
+* Special Camera triggers
+* Player loses control meanwhile
+* Two black bars appears during events and fades out once in the game camera
+
+(ref: [Resident Evil 2 (Capcom) (6:35)](https://www.youtube.com/watch?v=kYmeNHhwQd4))
 
 
 ***
