@@ -79,11 +79,13 @@ Activation Sphere Collider
 
 ## References
 
+**Crouch**
 ![Crouch](https://images.fineartamerica.com/images-medium-large-5/girl-and-a-cat-anastasiya-malakhova.jpg)
 
+**Idle**
 ![Idle](https://thumbs.dreamstime.com/thumb_2022/20228698.jpg)
 
-
+**Light Pulse**
 ![Light Pulse](https://i.ytimg.com/vi/IJ171CdINl8/maxresdefault.jpg)
 
 
