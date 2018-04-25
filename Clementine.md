@@ -63,7 +63,8 @@ Player can press A button to emit a light pulse.
 * Idle
 * ToWalk (between Idle and Walk)
 * Walk
-* Exhausted **(NEW)**
+* Walk Exhausted **(NEW)**
+* Idle Exhausted **(NEW)**
 * Run
 * To Stop (between Run and Idle)
 * Light Pulse **(NEW)**
