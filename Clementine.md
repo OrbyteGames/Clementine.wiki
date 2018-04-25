@@ -1,7 +1,6 @@
 
 * [Movement](https://github.com/OrbyteGames/Clementine/wiki/Clementine#movement)
-* [Climb](https://github.com/OrbyteGames/Clementine/wiki/Clementine#climb)
-* [Sphere Collider](https://github.com/OrbyteGames/Clementine/wiki/Clementine#sphere-colliders)
+* [Light Pulse](https://github.com/OrbyteGames/Clementine/wiki/Clementine#use-light-pulse-a-buttton)
 * [Light Footprints](https://github.com/OrbyteGames/Clementine/wiki/Clementine#light-footprints)
 * [Animations List](https://github.com/OrbyteGames/Clementine/wiki/Clementine#animations-list)
 
