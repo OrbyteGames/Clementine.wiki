@@ -51,10 +51,6 @@ Activation Sphere Collider
 * Its flickers the first 0.5 sec
 * After the 0.5 sec it flickers randomly 
 
-FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=Myn_YNHHvaE))
-
-![](https://image.ibb.co/jzCqtS/Sphere_Colliders.jpg)
-
 ***
 
 ### Light Footprints
@@ -85,7 +81,7 @@ FX Sphere Collider (ref: [Castelvania4 42:35](https://www.youtube.com/watch?v=My
 
 ![Crouch](https://images.fineartamerica.com/images-medium-large-5/girl-and-a-cat-anastasiya-malakhova.jpg)
 
-![](https://thumbs.dreamstime.com/thumb_2022/20228698.jpg)
+![Idle](https://thumbs.dreamstime.com/thumb_2022/20228698.jpg)
 
 
 ![Light Pulse](https://i.ytimg.com/vi/IJ171CdINl8/maxresdefault.jpg)
