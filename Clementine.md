@@ -37,9 +37,7 @@ Player can press A button to emit a light pulse.
 
 ***
 
-### Sphere Colliders
-
-Activation Sphere Collider
+### Lights within Light Pulse Range
 
 * When a Light On object is within 4m range it enters in Flickering State
 * When a Light Off object is within 4m range it enters in Flickering State
