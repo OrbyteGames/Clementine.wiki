@@ -18,6 +18,19 @@
 
 ***
 
+### Use Inner Power
+Player can press A button to emit a light pulse. 
+* The light intense normal state is 0
+* A pulse rise it 25 
+* Falls slowly over time
+* A pulse within a light On Object has a 20% chance to make it explode (range 4 meters)
+* A pulse turns On Light Off Objects (range 4 meters for lights 1m for toys(robot))
+* A 100% intense pulse turns On Puzzle Spotlights(range 1m)
+* If reached 100% Light intense it remains at 100% for 1 sec then falls slowly and player cannot use Pulse untill 0 is reached. During this time Clementine speed is reduced by 50%
+* Set attributes for all
+
+***
+
 ### Climb
 The player can climb 1 m heights. It must be 1x1 m up for animation (ref:[Prince of Persia](https://www.youtube.com/watch?v=UgKP0kYnGmU)) 
 
