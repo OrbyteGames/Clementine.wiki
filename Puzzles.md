@@ -36,7 +36,12 @@
 
 ***
 
-### Puzzle 3: Water tank
+### Puzzle 3: Balconies
+
+![](https://image.ibb.co/b0uT3c/Puzzle3.gif)
+
+***
+
 ### Puzzle 4: Move a train (under work)
 
 
