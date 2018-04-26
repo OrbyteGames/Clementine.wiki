@@ -38,6 +38,8 @@
 
 ### Puzzle 3: Balconies
 
+![](https://image.ibb.co/dn7nWx/puzzle3.gif)
+
 ![](https://image.ibb.co/b0uT3c/Puzzle3.gif)
 
 ***
