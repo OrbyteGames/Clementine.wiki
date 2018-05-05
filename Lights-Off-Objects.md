@@ -1,15 +1,12 @@
-When FX Sphere Collider (NEVER USE COLLIDERS, INSTEAD CALCULATE DISTANCE BY SCRIPT) contacts with, the object turns on, then starts animation and sound while within range
-
-* If the object is a light the range is 4m
-* If the object belongs to a puzzle the range is 2m
+Starts to flickering when in range (4m) if the player uses Light Pulse it turns On for 6 sec
+A 100% Light Pulse make the light remains On for 10 sec
 
 Includes:
 * Script
 * Light (or lights) 
 * Mesh
-* Animation
-* Materials
-* Animation Sound (if required)
+* Materials (turned off diffuse and emissive)
+
 
 
 
