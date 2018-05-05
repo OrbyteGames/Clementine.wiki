@@ -19,7 +19,7 @@ Used to tell parts of the narrative or focus puzzle events
 
 ***
 
-### The mechanic horse
+### The mechanic horsy
 Includes:
 * Mesh
 * Animation
@@ -40,6 +40,12 @@ When activated the Clementine's shadow appears riding in the wall and his parent
 ***
 
 ### The window
+Includes:
+* Mesh
+* Animation
+* Lights
+* Leitmotiv,
+* Family happy sound
 
 ![](http://www.annietaophotography.com/wp-content/uploads/2013/01/San-Francisco-lifestyle-family-photography-family-playing-on-the-couch-by-the-window-BxW.jpg)
 When Clementine passes by the light turns on, and family's shadows is projected over the glass
