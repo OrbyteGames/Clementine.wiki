@@ -6,6 +6,8 @@
 * Group objects (20,000 polys max)
 * Name all
 * Ghost plants
+* Puzzle 3 new space
+* Puzzle 4 new space
 
 ### Clementine Pulse Light
 * Animations (walk...)
