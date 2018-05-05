@@ -8,12 +8,12 @@
  
 ### Puzzle 1: Free the Cat
 * The wheel in front of the car is always spinning
-* The cat's tail is trapped in the door
+* The cat is trapped in the corridor
 
-1. The player turns On the Puzzle Spotlight by approaching
-1. The wheel's shadow spins the door's wheel
-1. The cat is free
+1. The player turns On the Puzzle Spotlight by performing a 100% Light Pulse
+1. The wheel's shadow spins the door's mechanism
 1. The door opens
+
 
 ![](https://image.ibb.co/kELmq7/Puzzle1.jpg)
 
@@ -22,14 +22,14 @@
 
 ### Puzzle 2: Push the container
 * The container blocks the way
+* There is some Electric Toys over the floor
+* One is the robot
 
 1. The player turns On the Puzzle Spotlight by a 100% Light Pulse
-1. The player turns On the toy robot (electric toy)
+1. The player pushes with Light Pulses (or one 100% Light Pulse) the robot
 1. The toy robot walks ahead
 1. The toy robot's shadow pushes the container
 1. When the robot is about to open the way > Cinematic
-1. There is more toys over the place
-
 
 ![](https://image.ibb.co/f80ONn/Puzzle2.jpg)
 
