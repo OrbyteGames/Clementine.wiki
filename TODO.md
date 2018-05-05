@@ -3,7 +3,7 @@
 ### City
 * Optimize polys
 * Uv's (paint city and objects)
-* Set objects (20,000 polys max)
+* Group objects (20,000 polys max)
 * Name all
 * Ghost plants
 
