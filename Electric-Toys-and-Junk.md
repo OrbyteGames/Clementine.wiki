@@ -12,12 +12,13 @@ Includes:
 
 ### Examples:
 
+
+![](https://media.istockphoto.com/photos/retro-tin-robot-toy-picture-id183421504?s=170667a)
+
 ![](https://recyclenation.com/wp-content/uploads/2013/03/refrigerator-recycling.jpg)
 
 
 ![](https://france3-regions.francetvinfo.fr/hauts-de-france/sites/regions_france3/files/styles/top_big/public/assets/images/2015/11/05/dechets_electroniques_et_electriques.jpg?itok=Q7KqVv7m)
-
-![](https://media.istockphoto.com/photos/retro-tin-robot-toy-picture-id183421504?s=170667a)
 
 ![](https://audiogold.co.uk/app/uploads/2017/04/BIG_wriggling-coca-cola-can.jpg)
 
