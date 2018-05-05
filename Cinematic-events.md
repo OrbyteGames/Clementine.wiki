@@ -47,6 +47,10 @@ Includes:
 * Leitmotiv,
 * Family happy sound
 
+Execution:
+
+![](https://image.ibb.co/iMTcg7/Flashback_2_Timeline.jpg)
+
 ![](http://www.annietaophotography.com/wp-content/uploads/2013/01/San-Francisco-lifestyle-family-photography-family-playing-on-the-couch-by-the-window-BxW.jpg)
 When Clementine passes by the light turns on, and family's shadows is projected over the glass
 
