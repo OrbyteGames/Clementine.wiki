@@ -22,6 +22,7 @@
       * [Lights On Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-On-Objects)
       * [Lights Off Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-Off-Objects)
       * [Neutral Lights](https://github.com/OrbyteGames/Clementine/wiki/Neutral-Lights)
+      * [Electric Toys and Junk](https://github.com/OrbyteGames/Clementine/wiki/Electric-Toys-and-Junk)
       * [People](https://github.com/OrbyteGames/Clementine/wiki/People)
 
    
