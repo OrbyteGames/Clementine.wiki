@@ -13,6 +13,9 @@
 * Animations (walk...)
 * Script
 * Animation
+* Volumetric Light
+* Particle system
+* Sound (Pulse)
 
 ***
 
@@ -20,25 +23,28 @@
 
 On Lights (already On)
 * Script (Flickering within distance (4m), turns off light and explodes when Light Pulse(recovers after 6 sec))
-* Mesh
-* None emissive mat and emissive mat
+* Spot Light (Big Radius, Cast Shadows) //maybe Point Light in some cases
+* Mesh (including bulbs)
+* None emissive UVs (and emissive UVs for bulbs) 
 * Sparks PS
 * Smoke PS
-* Sound (Explosion)
+* Sounds (Overcharge and Explosion)
 
 OFF Lights (already off)
 * Script (Flickering within distance (4m), turns On light when Light Pulse(turns off after 6 sec))
-* Mesh
-* None emissive mat and emissive mat
+* Point Light (Smaller radius, No Shadows)
+* Mesh (including bulbs)
+* None emissive UVs (and emissive UVs for bulbs) 
 * Sound (bip)
 
 ***
 
 Electric Toys (and gadgets)
 * Script (Plays animation, sound and lights when Light Pulse (1m) )
-* Mesh
-* None emissive mat and emissive mat
-* Sparks PS
+* Mesh (including bulbs)
+* Point Lights (Smaller radius, No Shadows) //maybe Spot Lights in some cases
+* None emissive UVs (and emissive UVs for bulbs) 
+* Various Particle Systems (Sparks, Smoke, ...)
 * Sound (varies)
 Robot, Car, Dancing Can, Microwaves, Fridge, ...
 
@@ -48,11 +54,10 @@ Robot, Car, Dancing Can, Microwaves, Fridge, ...
 * Script
     * Walking circuit
     * Fades when contact
-    * 
-* Mesh
+    
+* Mesh (It would be good that it will be valid for adult and children)
 * Rig
-* Animation (walk)
-* Poses (sit, looking,...)
+* Animation (walk, standing, sitting, playing, swinguing, ...)
 * Sound when close
 
 ***
