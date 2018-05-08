@@ -1,4 +1,13 @@
-## TODO
+### Menu
+* Buttons
+   * Active
+   * MouseOver (Animated?)
+   * Pressed (Animated?)
+   * Inactive (if needed)
+* Sounds
+   * MouseOver
+   * Pressed
+   * Wrong Button
 
 ### City
 * Optimize polys
