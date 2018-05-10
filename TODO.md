@@ -36,6 +36,8 @@
     * Meow
     * Smell
     * Jump
+* Script
+* Sounds
 
 ***
 
