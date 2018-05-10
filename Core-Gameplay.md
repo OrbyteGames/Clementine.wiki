@@ -17,3 +17,5 @@ Clementine has to solve 4 puzzles. For each puzzle the cat turns on a spotlight 
   * [Lights Off Objects](https://github.com/OrbyteGames/Clementine/wiki/Lights-Off-Objects)
   * [Neutral Lights](https://github.com/OrbyteGames/Clementine/wiki/Neutral-Lights)
   * [People](https://github.com/OrbyteGames/Clementine/wiki/People)
+
+![](https://image.ibb.co/fdswYy/BC2.jpg)
