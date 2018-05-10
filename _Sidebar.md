@@ -32,3 +32,5 @@
 * [Sound and Music](https://github.com/OrbyteGames/Clementine/wiki/Sound-and-Music)
 * [Logic Support & Tools](https://github.com/OrbyteGames/Clementine/wiki/Logic-support-&-tools)
 * [Look & Feel](https://github.com/OrbyteGames/Clementine/wiki/Look-&-Feel)
+
+[Pending Tasks](https://github.com/OrbyteGames/Clementine/wiki/TODO)
