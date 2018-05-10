@@ -7,3 +7,5 @@ Welcome to the Clementine wiki!
 * [Sound and Music](https://github.com/OrbyteGames/Clementine/wiki/Sound-and-Music)
 * [Logic Support & tools](https://github.com/OrbyteGames/Clementine/wiki/Logic-support-&-tools)
 * [Look & feel](https://github.com/OrbyteGames/Clementine/wiki/Look-&-Feel)
+
+![](https://image.ibb.co/jZ2oDy/BC.jpg)
