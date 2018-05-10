@@ -8,4 +8,4 @@ Welcome to the Clementine wiki!
 * [Logic Support & tools](https://github.com/OrbyteGames/Clementine/wiki/Logic-support-&-tools)
 * [Look & feel](https://github.com/OrbyteGames/Clementine/wiki/Look-&-Feel)
 
-![](https://image.ibb.co/jZ2oDy/BC.jpg)
+![](https://image.ibb.co/gqE4Ld/BC1.jpg)
