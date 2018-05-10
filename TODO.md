@@ -28,6 +28,17 @@
 
 ***
 
+### Cat
+* Animations 
+    * Walk
+    * Run
+    * Idle (2)
+    * Meow
+    * Smell
+    * Jump
+
+***
+
 ### Lights
 
 On Lights (already On)
