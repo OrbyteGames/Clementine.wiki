@@ -34,6 +34,10 @@ Player can press A button to emit a light pulse.
 
 ![](https://image.ibb.co/dg6K9H/Light_Pulse.jpg)
 
+![](https://image.ibb.co/jzeKty/Pulse_Alert.jpg) 
+
+https://image.ibb.co/dAtOLd/Pulse_Light_SM.jpg
+
 ***
 
 ### Lights within Light Pulse Range
