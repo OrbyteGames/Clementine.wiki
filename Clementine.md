@@ -29,6 +29,7 @@ Player can press A button to emit a light pulse.
 * A 100% intense pulse turns On Puzzle Spotlights(range 1m)
 * If reached 100% Light intense it remains at 100% for 1 sec. Then Clementine enters Exhausted state
 * While Exhausted light falls slowly and player cannot use Pulse untill 0 is reached
+* Trying to Pulse while exhausted triggers an "error" sound
 * During Exhausted Clementine speed is reduced by 50%
 * Set attributes for all
 
