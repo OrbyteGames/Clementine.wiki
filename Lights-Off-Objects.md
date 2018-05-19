@@ -1,5 +1,4 @@
-Starts to flickering when in range (4m) if the player uses Light Pulse it turns On for 6 sec
-A 100% Light Pulse make the light remains On for 10 sec
+Turns On when within 4 meters. Turns Off when not
 
 Includes:
 * Script
