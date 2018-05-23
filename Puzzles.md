@@ -46,4 +46,9 @@
 
 ### Puzzle 4: Move a train (under work)
 
+***
 
+### Visual References
+
+Puzzle3:
+![](https://image.ibb.co/nidCfo/Puzzle3antenas_Referencias.jpg)
