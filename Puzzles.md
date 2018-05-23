@@ -33,6 +33,8 @@
 
 ![](https://image.ibb.co/f80ONn/Puzzle2.jpg)
 
+![](https://image.ibb.co/nHZ8mT/Puzzle2resum.jpg)
+
 
 ***
 
