@@ -22,7 +22,7 @@
 
 ### Puzzle 2: Push the container
 * The container blocks the way
-* There is some Electric Toys over the floor
+* There is some [Electric Toys](https://github.com/OrbyteGames/Clementine/wiki/Electric-Toys-and-Junk) over the floor
 * One is the robot
 
 1. The player turns On the Puzzle Spotlight by a 100% Light Pulse
