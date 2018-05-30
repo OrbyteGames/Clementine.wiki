@@ -19,6 +19,7 @@
 
 ### Use Light Pulse (A buttton)
 Player can press A button to emit a light pulse. 
+* The Light Pulse has inner cooldown or 0.2s
 * The light intense normal state is 0
 * A pulse rise it 25 
 * Falls slowly over time
