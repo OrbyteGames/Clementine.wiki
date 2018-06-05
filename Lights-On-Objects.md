@@ -1,11 +1,16 @@
-These lights are always On, if FX Sphere Collider contacts with, the light flickers 1 sec, after that, if still within range, flickers very low between 2-5 sec
+These lights are always On
+* If FX Sphere Collider contacts with, the light flickers 1 sec, after that, if still within range, flickers very low between 2-5 sec (Flickering has SFX)
+* If Light Pulse within range makes Spotlight intensity raises +2 along 0.2 sec
+* If 100% Light Pulse within range makes it exploding turning off the spotlight and activates Sparks(particle system)(Exploding has SFX). After that, 0.6 sec later, activates Smoke(Particle system)
 
 Includes:
 * Script
-* Point Light
+* Spot Light
 * Mesh
 * Materials
+* Particle systems
 * Flickering Sound
+* Exploding Sound
 
 ### Examples:
 
