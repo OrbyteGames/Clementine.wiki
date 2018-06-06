@@ -48,7 +48,9 @@ Used when:
 
 ### FX
 
-Reference: [Shockwave FX](https://www.youtube.com/watch?v=1HW_Uhztx68)
+Reference: 
+* [Shockwave FX](https://www.youtube.com/watch?v=1HW_Uhztx68)
+* [Light Bulb Sound Effects](https://www.youtube.com/watch?v=WqV78ppqBBE)
 
 List underwork
 
